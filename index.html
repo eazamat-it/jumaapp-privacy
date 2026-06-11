@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Juma App</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+  :root {
+    --dark:   #0A1628;
+    --mid:    #111d3c;
+    --gold:   #C9A84C;
+    --gold2:  #e8c97a;
+    --text:   #F0EDE4;
+    --dim:    #8B9DC0;
+    --border: rgba(201,168,76,0.18);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--dark);
+    color: var(--text);
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  header {
+    background: var(--mid);
+    border-bottom: 1px solid var(--border);
+    padding: 24px 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .logo {
+    width: 48px; height: 48px;
+    border-radius: 12px;
+    background: var(--dark);
+    border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 26px;
+  }
+
+  .header-text h1 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  .header-text span {
+    font-size: 12px;
+    color: var(--dim);
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+  }
+
+  .hero {
+    text-align: center;
+    padding: 40px 0 48px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 48px;
+  }
+
+  .hero h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+
+  .hero p {
+    color: var(--dim);
+    font-size: 14px;
+  }
+
+  .last-updated {
+    display: inline-block;
+    background: rgba(201,168,76,0.1);
+    border: 1px solid var(--border);
+    color: var(--gold);
+    font-size: 12px;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-top: 12px;
+  }
+
+  section {
+    margin-bottom: 40px;
+  }
+
+  section h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--gold);
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  section h3 .num {
+    width: 24px; height: 24px;
+    background: rgba(201,168,76,0.12);
+    border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px;
+    color: var(--gold);
+    flex-shrink: 0;
+  }
+
+  p { color: #c8c4bc; margin-bottom: 10px; }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+  }
+
+  ul li {
+    color: #c8c4bc;
+    padding: 6px 0 6px 20px;
+    position: relative;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+  }
+
+  ul li:last-child { border-bottom: none; }
+
+  ul li::before {
+    content: '·';
+    position: absolute;
+    left: 6px;
+    color: var(--gold);
+    font-size: 18px;
+    line-height: 1.2;
+  }
+
+  .card {
+    background: var(--mid);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 16px 0;
+  }
+
+  .card-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .card-row:last-child { border-bottom: none; padding-bottom: 0; }
+
+  .card-icon {
+    font-size: 20px;
+    width: 36px;
+    text-align: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .card-content strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 2px;
+  }
+
+  .card-content span {
+    font-size: 13px;
+    color: var(--dim);
+  }
+
+  .highlight {
+    background: rgba(201,168,76,0.07);
+    border-left: 3px solid var(--gold);
+    border-radius: 0 8px 8px 0;
+    padding: 14px 16px;
+    margin: 16px 0;
+    font-size: 14px;
+    color: #c8c4bc;
+  }
+
+  .contact-block {
+    background: var(--mid);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 24px;
+    text-align: center;
+    margin-top: 48px;
+  }
+
+  .contact-block h3 {
+    border: none;
+    justify-content: center;
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  .contact-block p {
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+
+  .contact-block a {
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+  }
+
+  .contact-block a:hover { text-decoration: underline; }
+
+  .lang-switcher {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+  }
+
+  .lang-btn {
+    padding: 6px 16px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--dim);
+    font-size: 13px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.15s;
+  }
+
+  .lang-btn.active, .lang-btn:hover {
+    background: rgba(201,168,76,0.1);
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  footer {
+    text-align: center;
+    padding: 32px 20px;
+    border-top: 1px solid var(--border);
+    color: var(--dim);
+    font-size: 12px;
+  }
+
+  @media (max-width: 480px) {
+    .hero h2 { font-size: 22px; }
+    .container { padding: 24px 16px 60px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🕌</div>
+  <div class="header-text">
+    <h1>Juma App</h1>
+    <span>Время намаза · Азан · Кибла · Коран</span>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="hero">
+    <h2>Privacy Policy</h2>
+    <p>Политика конфиденциальности / سياسة الخصوصية</p>
+    <div class="last-updated">Обновлено: июнь 2026</div>
+  </div>
+
+  <div class="lang-switcher">
+    <button class="lang-btn active" onclick="showLang('ru',this)">Русский</button>
+    <button class="lang-btn" onclick="showLang('kk',this)">Қазақша</button>
+    <button class="lang-btn" onclick="showLang('en',this)">English</button>
+    <button class="lang-btn" onclick="showLang('ar',this)">العربية</button>
+  </div>
+
+  <!-- RUSSIAN -->
+  <div id="lang-ru">
+
+    <section>
+      <h3><span class="num">1</span> Общие положения</h3>
+      <p>Приложение <strong>Juma App</strong> («мы», «приложение») уважает вашу конфиденциальность. Эта политика объясняет какие данные мы используем и как.</p>
+      <div class="highlight">Мы не продаём и не передаём ваши личные данные третьим лицам.</div>
+    </section>
+
+    <section>
+      <h3><span class="num">2</span> Какие данные мы используем</h3>
+      <div class="card">
+        <div class="card-row">
+          <div class="card-icon">📍</div>
+          <div class="card-content">
+            <strong>Геолокация</strong>
+            <span>Используется только для расчёта точного времени намаза и направления киблы. Не сохраняется на серверах. Обрабатывается на вашем устройстве.</span>
+          </div>
+        </div>
+        <div class="card-row">
+          <div class="card-icon">🔔</div>
+          <div class="card-content">
+            <strong>Уведомления</strong>
+            <span>Используются для отправки напоминаний о времени намаза (Фаджр, Зухр, Аср, Магриб, Иша). Включаются только с вашего разрешения.</span>
+          </div>
+        </div>
+        <div class="card-row">
+          <div class="card-icon">⚙️</div>
+          <div class="card-content">
+            <strong>Настройки приложения</strong>
+            <span>Язык, тема, метод расчёта, выбор города — хранятся локально на вашем устройстве в AsyncStorage. Не передаются на серверы.</span>
+          </div>
+        </div>
+        <div class="card-row">
+          <div class="card-icon">🌐</div>
+          <div class="card-content">
+            <strong>Интернет-запросы</strong>
+            <span>Приложение обращается к API для получения актуального времени намаза (aladhan.com, muftyat.kz). Запросы содержат только координаты и дату. Личные данные не передаются.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h3><span class="num">3</span> Что мы НЕ собираем</h3>
+      <ul>
+        <li>Имя, email, номер телефона или любые личные данные</li>
+        <li>История поиска или действий в приложении</li>
+        <li>Данные платёжных карт (приложение бесплатное)</li>
+        <li>Контакты, SMS, фотографии</li>
+        <li>Рекламные идентификаторы (IDFA, GAID)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3><span class="num">4</span> Разрешения приложения</h3>
+      <ul>
+        <li><strong>Геолокация</strong> — для расчёта намаза и киблы</li>
+        <li><strong>Уведомления</strong> — для азана и напоминаний</li>
+        <li><strong>Камера</strong> — для компаса (ориентация устройства)</li>
+        <li><strong>Аудио</strong> — для воспроизведения азана</li>
+      </ul>
+      <p style="margin-top:12px">Все разрешения запрашиваются явно. Вы можете отозвать любое разрешение в настройках устройства.</p>
+    </section>
+
+    <section>
+      <h3><span class="num">5</span> Третьи стороны</h3>
+      <p>Приложение использует следующие внешние сервисы исключительно для работы функций:</p>
+      <ul>
+        <li><strong>aladhan.com</strong> — API времени намаза (только координаты)</li>
+        <li><strong>muftyat.kz</strong> — официальное расписание ДУМК для Казахстана</li>
+        <li><strong>Expo / React Native</strong> — платформа разработки</li>
+      </ul>
+      <p style="margin-top:10px">Мы не используем рекламные SDK, аналитику (Firebase, Amplitude и т.д.) или трекеры.</p>
+    </section>
+
+    <section>
+      <h3><span class="num">6</span> Дети</h3>
+      <p>Приложение подходит для всех возрастов. Мы не собираем данные детей до 13 лет намеренно.</p>
+    </section>
+
+    <section>
+      <h3><span class="num">7</span> Изменения политики</h3>
+      <p>При изменении политики конфиденциальности мы обновим дату вверху страницы. Продолжение использования приложения означает согласие с обновлённой политикой.</p>
+    </section>
+
+  </div>
+
+  <!-- KAZAKH -->
+  <div id="lang-kk" style="display:none">
+    <section>
+      <h3><span class="num">1</span> Жалпы ережелер</h3>
+      <p><strong>Juma App</strong> қосымшасы сіздің жеке деректеріңізді құрметтейді. Бұл саясат қандай деректерді пайдаланатынымызды түсіндіреді.</p>
+      <div class="highlight">Біз сіздің жеке деректеріңізді үшінші тараптарға сатпаймыз және бермейміз.</div>
+    </section>
+    <section>
+      <h3><span class="num">2</span> Қандай деректер пайдаланылады</h3>
+      <div class="card">
+        <div class="card-row">
+          <div class="card-icon">📍</div>
+          <div class="card-content"><strong>Геолокация</strong><span>Намаз уақытын және құбыла бағытын есептеу үшін ғана. Серверде сақталмайды.</span></div>
+        </div>
+        <div class="card-row">
+          <div class="card-icon">🔔</div>
+          <div class="card-content"><strong>Хабарландырулар</strong><span>Намаз уақыты туралы еске салу үшін. Тек сіздің рұқсатыңызбен қосылады.</span></div>
+        </div>
+        <div class="card-row">
+          <div class="card-icon">⚙️</div>
+          <div class="card-content"><strong>Қосымша баптаулары</strong><span>Тіл, тақырып, қала таңдауы — тек сіздің құрылғыңызда сақталады.</span></div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h3><span class="num">3</span> Біз жинамайтын деректер</h3>
+      <ul>
+        <li>Аты-жөн, email, телефон нөмірі</li>
+        <li>Іздеу тарихы немесе қосымшадағы әрекеттер</li>
+        <li>Төлем деректері (қосымша тегін)</li>
+        <li>Жарнамалық идентификаторлар</li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- ENGLISH -->
+  <div id="lang-en" style="display:none">
+    <section>
+      <h3><span class="num">1</span> Overview</h3>
+      <p><strong>Juma App</strong> ("we", "the app") respects your privacy. This policy explains what data we use and how.</p>
+      <div class="highlight">We do not sell or share your personal data with third parties.</div>
+    </section>
+    <section>
+      <h3><span class="num">2</span> Data We Use</h3>
+      <div class="card">
+        <div class="card-row">
+          <div class="card-icon">📍</div>
+          <div class="card-content"><strong>Location</strong><span>Used only to calculate accurate prayer times and qibla direction. Processed on your device. Never stored on servers.</span></div>
+        </div>
+        <div class="card-row">
+          <div class="card-icon">🔔</div>
+          <div class="card-content"><strong>Notifications</strong><span>Used to deliver prayer time reminders (Fajr, Dhuhr, Asr, Maghrib, Isha). Enabled only with your permission.</span></div>
+        </div>
+        <div class="card-row">
+          <div class="card-icon">⚙️</div>
+          <div class="card-content"><strong>App Settings</strong><span>Language, theme, calculation method, city — stored locally on your device via AsyncStorage. Never sent to servers.</span></div>
+        </div>
+        <div class="card-row">
+          <div class="card-icon">🌐</div>
+          <div class="card-content"><strong>Network Requests</strong><span>The app calls prayer time APIs (aladhan.com, muftyat.kz) with coordinates and date only. No personal data is transmitted.</span></div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h3><span class="num">3</span> What We Do NOT Collect</h3>
+      <ul>
+        <li>Name, email, phone number or any personal identifiers</li>
+        <li>Search history or in-app activity logs</li>
+        <li>Payment information (the app is free)</li>
+        <li>Contacts, messages, or photos</li>
+        <li>Advertising identifiers (IDFA, GAID)</li>
+      </ul>
+    </section>
+    <section>
+      <h3><span class="num">4</span> App Permissions</h3>
+      <ul>
+        <li><strong>Location</strong> — for prayer times and qibla</li>
+        <li><strong>Notifications</strong> — for azan and reminders</li>
+        <li><strong>Camera</strong> — for compass orientation</li>
+        <li><strong>Audio</strong> — for azan playback</li>
+      </ul>
+    </section>
+    <section>
+      <h3><span class="num">5</span> Third Parties</h3>
+      <ul>
+        <li><strong>aladhan.com</strong> — prayer time API (coordinates only)</li>
+        <li><strong>muftyat.kz</strong> — official DUMK schedule for Kazakhstan</li>
+        <li><strong>Expo / React Native</strong> — development framework</li>
+      </ul>
+      <p style="margin-top:10px">We do not use ad SDKs, analytics (Firebase, Amplitude, etc.) or trackers.</p>
+    </section>
+    <section>
+      <h3><span class="num">6</span> Children</h3>
+      <p>The app is suitable for all ages. We do not knowingly collect data from children under 13.</p>
+    </section>
+  </div>
+
+  <!-- ARABIC -->
+  <div id="lang-ar" style="display:none;direction:rtl;text-align:right">
+    <section>
+      <h3 style="justify-content:flex-end"><span class="num">١</span> مقدمة</h3>
+      <p>يحترم تطبيق <strong>Juma App</strong> خصوصيتك. توضح هذه السياسة البيانات التي نستخدمها وكيفية استخدامها.</p>
+      <div class="highlight">نحن لا نبيع بياناتك الشخصية ولا نشاركها مع أطراف ثالثة.</div>
+    </section>
+    <section>
+      <h3 style="justify-content:flex-end"><span class="num">٢</span> البيانات التي نستخدمها</h3>
+      <div class="card">
+        <div class="card-row" style="flex-direction:row-reverse">
+          <div class="card-icon">📍</div>
+          <div class="card-content"><strong>الموقع الجغرافي</strong><span>يُستخدم فقط لحساب أوقات الصلاة واتجاه القبلة. لا يُخزَّن على الخوادم.</span></div>
+        </div>
+        <div class="card-row" style="flex-direction:row-reverse">
+          <div class="card-icon">🔔</div>
+          <div class="card-content"><strong>الإشعارات</strong><span>تُستخدم لإرسال تذكيرات بأوقات الصلاة. تُفعَّل بإذنك فقط.</span></div>
+        </div>
+        <div class="card-row" style="flex-direction:row-reverse">
+          <div class="card-icon">⚙️</div>
+          <div class="card-content"><strong>إعدادات التطبيق</strong><span>اللغة والسمة واختيار المدينة — تُخزَّن محلياً على جهازك فقط.</span></div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h3 style="justify-content:flex-end"><span class="num">٣</span> ما لا نجمعه</h3>
+      <ul style="padding-right:20px;padding-left:0">
+        <li style="padding-right:20px;padding-left:0">الاسم أو البريد الإلكتروني أو رقم الهاتف</li>
+        <li style="padding-right:20px;padding-left:0">سجل البحث أو النشاط داخل التطبيق</li>
+        <li style="padding-right:20px;padding-left:0">بيانات الدفع (التطبيق مجاني)</li>
+        <li style="padding-right:20px;padding-left:0">المعرّفات الإعلانية</li>
+      </ul>
+    </section>
+    <section>
+      <h3 style="justify-content:flex-end"><span class="num">٤</span> أذونات التطبيق</h3>
+      <ul style="padding-right:20px;padding-left:0">
+        <li style="padding-right:20px;padding-left:0"><strong>الموقع</strong> — لأوقات الصلاة والقبلة</li>
+        <li style="padding-right:20px;padding-left:0"><strong>الإشعارات</strong> — للأذان والتذكيرات</li>
+        <li style="padding-right:20px;padding-left:0"><strong>الصوت</strong> — لتشغيل الأذان</li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="contact-block">
+    <h3>✉️ Связаться с нами</h3>
+    <p>Есть вопросы по конфиденциальности? Напишите нам.</p>
+    <a href="mailto:eazamat2023@gmail.com">eazamat2023@gmail.com</a>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Juma App · Все права защищены ·
+  <a href="mailto:eazamat2023@gmail.com" style="color:var(--gold);text-decoration:none">eazamat2023@gmail.com</a>
+</footer>
+
+<script>
+function showLang(lang, btn) {
+  ['ru','kk','en','ar'].forEach(l => {
+    document.getElementById('lang-'+l).style.display = l === lang ? 'block' : 'none';
+  });
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+</script>
+</body>
+</html>
